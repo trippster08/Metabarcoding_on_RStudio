@@ -278,7 +278,7 @@ phyloseq::taxa_names(physeq)[1:20]
 # We can also look at the tree in greater detail, including adding labels that
 # show factor variables for each branch. "color", "shape", and "size" are all
 # terminal branch labels that can show variable values.  "base.spacing" and
-# "min.abundance" are for making these labels easier to see when there are a 
+# "min.abundance" are for making these labels easier to see when there are a
 # lot.
 phyloseq::plot_tree(
   physeq,
